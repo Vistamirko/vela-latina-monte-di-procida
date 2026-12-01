@@ -2,12 +2,14 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SponsorsSection from "@/components/SponsorsSection";
 import { FLEET_DATA, Boat } from "@/data/associationData";
 import {
   Anchor,
+  ArrowRight,
   Award,
   ChevronLeft,
   ChevronRight,
@@ -19,6 +21,7 @@ import PhotoPlaceholder from "@/components/PhotoPlaceholder";
 
 export default function AssociazionePage() {
   const [selectedBoatIndex, setSelectedBoatIndex] = useState(0);
+  const [selectedGalleryIndex, setSelectedGalleryIndex] = useState(0);
   const [membershipSubmitted, setMembershipSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
@@ -31,6 +34,12 @@ export default function AssociazionePage() {
     tipologia: "Socio Praticante (Voga & Vela Latina)",
   });
   const activeBoat: Boat = FLEET_DATA[selectedBoatIndex];
+  const activeGallery = activeBoat.gallery && activeBoat.gallery.length > 0 ? activeBoat.gallery : null;
+  const activePhoto = activeGallery ? activeGallery[selectedGalleryIndex] ?? activeGallery[0] : null;
+  const selectBoat = (index: number) => {
+    setSelectedBoatIndex(index);
+    setSelectedGalleryIndex(0);
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -172,7 +181,7 @@ export default function AssociazionePage() {
               {FLEET_DATA.map((boat, idx) => (
                 <button
                   key={boat.id}
-                  onClick={() => setSelectedBoatIndex(idx)}
+                  onClick={() => selectBoat(idx)}
                   className={`px-3 py-2 text-[10px] font-mono tracking-widest border transition-all cursor-pointer shrink-0 ${
                     idx === selectedBoatIndex
                       ? "border-[#0a1c2a] bg-[#0a1c2a] text-white font-bold"
@@ -186,25 +195,75 @@ export default function AssociazionePage() {
           </div>
 
           {/* Scheda Imbarcazione Selezionata */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center bg-white border border-slate-200 p-6 sm:p-10 lg:p-14 shadow-xs">
-            <div className="lg:col-span-7 relative h-72 sm:h-96 md:h-[480px] w-full rounded-xs overflow-hidden border border-slate-200 bg-slate-50 flex items-center justify-center">
-              {activeBoat.image ? (
-                <>
-                  <Image
-                    src={activeBoat.image}
-                    alt={activeBoat.name}
-                    fill
-                    className="object-cover"
-                  />
-                  {activeBoat.badge && (
-                    <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 bg-white/95 border border-slate-300 text-[#0a1c2a] text-[10px] uppercase tracking-[0.2em] font-mono font-semibold shadow-xs">
-                      <Award className="w-3 h-3 text-[#b8860b]" />
-                      <span>{activeBoat.badge}</span>
-                    </div>
-                  )}
-                </>
-              ) : (
-                <PhotoPlaceholder title={`Imbarcazione ${activeBoat.name}`} />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start bg-white border border-slate-200 p-6 sm:p-10 lg:p-14 shadow-xs">
+            <div className="lg:col-span-7 space-y-3">
+              <div className="relative h-72 sm:h-96 md:h-[480px] w-full rounded-xs overflow-hidden border border-slate-200 bg-[#fbfaf6] flex items-center justify-center">
+                {activePhoto ? (
+                  <>
+                    <Image
+                      src={activePhoto.src}
+                      alt={activePhoto.caption}
+                      fill
+                      className={activePhoto.portrait ? "object-contain p-2" : "object-cover"}
+                    />
+                    {activeBoat.badge && (
+                      <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 bg-white/95 border border-slate-300 text-[#0a1c2a] text-[10px] uppercase tracking-[0.2em] font-mono font-semibold shadow-xs">
+                        <Award className="w-3 h-3 text-[#b8860b]" />
+                        <span>{activeBoat.badge}</span>
+                      </div>
+                    )}
+                  </>
+                ) : activeBoat.image ? (
+                  <>
+                    <Image
+                      src={activeBoat.image}
+                      alt={activeBoat.name}
+                      fill
+                      className="object-cover"
+                    />
+                    {activeBoat.badge && (
+                      <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 bg-white/95 border border-slate-300 text-[#0a1c2a] text-[10px] uppercase tracking-[0.2em] font-mono font-semibold shadow-xs">
+                        <Award className="w-3 h-3 text-[#b8860b]" />
+                        <span>{activeBoat.badge}</span>
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <PhotoPlaceholder title={`Imbarcazione ${activeBoat.name}`} />
+                )}
+              </div>
+
+              {activePhoto && (
+                <p className="text-xs text-slate-600 italic font-['Cormorant_Garamond'] text-base leading-snug px-1">
+                  {activePhoto.caption}
+                </p>
+              )}
+
+              {activeGallery && activeGallery.length > 1 && (
+                <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 pt-1">
+                  {activeGallery.map((photo, pIdx) => (
+                    <button
+                      key={photo.src}
+                      type="button"
+                      onClick={() => setSelectedGalleryIndex(pIdx)}
+                      title={photo.label || photo.caption}
+                      aria-label={photo.label || `Foto ${pIdx + 1} di ${activeBoat.name}`}
+                      className={`relative h-14 sm:h-16 w-full rounded-xs overflow-hidden border transition-all cursor-pointer bg-[#fbfaf6] ${
+                        pIdx === selectedGalleryIndex
+                          ? "border-[#0a1c2a] ring-1 ring-[#0a1c2a]"
+                          : "border-slate-200 opacity-75 hover:opacity-100 hover:border-slate-400"
+                      }`}
+                    >
+                      <Image
+                        src={photo.src}
+                        alt={photo.label || photo.caption}
+                        fill
+                        sizes="96px"
+                        className="object-cover"
+                      />
+                    </button>
+                  ))}
+                </div>
               )}
             </div>
 
@@ -231,25 +290,35 @@ export default function AssociazionePage() {
               <div className="pt-4 border-t border-slate-300 grid grid-cols-2 gap-4 text-[11px] uppercase tracking-wider text-slate-800 font-mono">
                 <div>
                   <span className="text-[#0a1c2a] font-bold block">Cantiere</span>
-                  <span className="text-[#0a1c2a] font-sans text-xs font-medium">
+                  <span className="text-[#0a1c2a] font-sans text-xs font-medium normal-case tracking-normal">
                     {activeBoat.shipyard}
                   </span>
                 </div>
                 <div>
                   <span className="text-[#0a1c2a] font-bold block">Armamento</span>
-                  <span className="text-[#0a1c2a] font-sans text-xs font-medium">
+                  <span className="text-[#0a1c2a] font-sans text-xs font-medium normal-case tracking-normal">
                     {activeBoat.rig}
                   </span>
                 </div>
               </div>
+
+              {activeBoat.articleSlug && (
+                <Link
+                  href={`/blog/${activeBoat.articleSlug}`}
+                  className="inline-flex items-center justify-between gap-2 px-4 py-3 bg-[#fbfaf6] border border-slate-300 hover:border-[#0a1c2a] text-[11px] font-mono uppercase tracking-wider text-[#0a1c2a] font-bold transition-colors"
+                >
+                  <span>Leggi la storia del Varo &amp; sfoglia le foto</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-[#1b5b80] shrink-0" />
+                </Link>
+              )}
 
               <div className="flex items-center justify-between pt-4 border-t border-slate-200">
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
                     onClick={() =>
-                      setSelectedBoatIndex(
-                        (prev) => (prev - 1 + FLEET_DATA.length) % FLEET_DATA.length
+                      selectBoat(
+                        (selectedBoatIndex - 1 + FLEET_DATA.length) % FLEET_DATA.length
                       )
                     }
                     aria-label="Imbarcazione precedente"
@@ -260,7 +329,7 @@ export default function AssociazionePage() {
                   <button
                     type="button"
                     onClick={() =>
-                      setSelectedBoatIndex((prev) => (prev + 1) % FLEET_DATA.length)
+                      selectBoat((selectedBoatIndex + 1) % FLEET_DATA.length)
                     }
                     aria-label="Imbarcazione successiva"
                     className="p-2 border border-slate-300 hover:border-[#0a1c2a] text-slate-700 hover:text-[#0a1c2a] bg-white cursor-pointer"

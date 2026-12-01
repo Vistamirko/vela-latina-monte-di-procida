@@ -1,5 +1,20 @@
 [
   {
+    "id": "evt-varo-san-michele-2018",
+    "title": "Varo del Gozzo San Michele Arcangelo al Nabilah",
+    "date": "11 Novembre 2018",
+    "location": "Nabilah · Spiaggia Romana, Campi Flegrei",
+    "category": "cultura",
+    "badge": "Varo Storico · Con Pino Aprile",
+    "description": "Ritorno in mare dopo il restauro del gozzo costruito negli anni '60 dal Maestro d'ascia Della Ragione a Cappella, con la testa di lupo sul bompresso, l'incontro culturale con Pino Aprile e il «viaggio» in ramo d'ulivo con scheggia benedetta del Monte San Michele.",
+    "imageUrl": "/images/san-michele/varo-san-michele-battesimo.jpg",
+    "result": "Varo & Incontro Culturale",
+    "articleSlug": "varo-gozzo-san-michele-nabilah-storia-viaggio",
+    "published": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
     "id": "evt-st-tropez-2024",
     "title": "Les Voiles Latines de Saint-Tropez 2024",
     "date": "Maggio 2024",

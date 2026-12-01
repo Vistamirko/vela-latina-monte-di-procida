@@ -98,6 +98,22 @@ function writeLocalJson<T>(filename: string, data: T): void {
 
 const DEFAULT_EVENTS: EventItem[] = [
   {
+    id: "evt-varo-san-michele-2018",
+    title: "Varo del Gozzo San Michele Arcangelo al Nabilah",
+    date: "11 Novembre 2018",
+    location: "Nabilah · Spiaggia Romana, Campi Flegrei",
+    category: "cultura",
+    badge: "Varo Storico · Con Pino Aprile",
+    description:
+      "Ritorno in mare dopo il restauro del gozzo costruito negli anni '60 dal Maestro d'ascia Della Ragione a Cappella, con la testa di lupo sul bompresso, l'incontro culturale con Pino Aprile e il «viaggio» in ramo d'ulivo con scheggia benedetta del Monte San Michele.",
+    imageUrl: "/images/san-michele/varo-san-michele-battesimo.jpg",
+    result: "Varo & Incontro Culturale",
+    articleSlug: "varo-gozzo-san-michele-nabilah-storia-viaggio",
+    published: true,
+    createdAt: "2026-12-01T10:00:00.000Z",
+    updatedAt: "2026-12-01T10:00:00.000Z",
+  },
+  {
     id: "evt-st-tropez-2024",
     title: "Les Voiles Latines de Saint-Tropez 2024",
     date: "Maggio 2024",
@@ -162,6 +178,64 @@ const DEFAULT_EVENTS: EventItem[] = [
 ];
 
 const DEFAULT_BLOG_POSTS: BlogPost[] = [
+  {
+    id: "post-varo-san-michele-2018",
+    slug: "varo-gozzo-san-michele-nabilah-storia-viaggio",
+    title: "11 Novembre 2018: il varo del San Michele Arcangelo, la testa del lupo e il «viaggio» d'ulivo",
+    excerpt:
+      "Costruito negli anni '60 dal Maestro d'ascia Della Ragione a Cappella e riportato all'armo a vela latina: la storia del varo al Nabilah con Pino Aprile e della barra del timone diventata simbolo dell'Associazione.",
+    content: `L'**11 novembre 2018** rappresenta una pagina indimenticabile nella storia dell'Associazione Vela Latina Monte di Procida: il ritorno in mare, dopo il restauro, del gozzo tradizionale **San Michele Arcangelo**.
+
+Costruito negli **anni '60** dal **Maestro d'ascia Della Ragione** a **Cappella**, frazione di Monte di Procida, lo scafo è stato sottoposto a un attento lavoro di restauro che ha consentito non solo di salvarne le linee d'acqua originarie, ma anche di **recuperare l'armo tradizionale a vela latina**.
+
+## La testa del lupo: un omaggio alla memoria marinara
+
+Sulla coperta prodiera del San Michele Arcangelo spicca un dettaglio scultoreo unico: una **testa di lupo intagliata nel legno** che funge da fermo al bompresso.
+
+![La testa di lupo intagliata sulla coperta prodiera come fermo al bompresso](/images/san-michele/testa-di-lupo-bompresso.jpg)
+
+Non si tratta di un semplice ornamento, ma di un tributo affettuoso alla storia viva della comunità montese: la testa di lupo è stata scelta per onorare un **vecchio e noto pescatore**, antico proprietario del gozzo, conosciuto da tutti proprio con questo soprannome.
+
+## Il varo al Nabilah e l'incontro culturale con Pino Aprile
+
+Il varo del San Michele Arcangelo, celebrato l'11 novembre 2018 presso la spiaggia del **Nabilah**, non è stato soltanto una festa di mare, ma un vero momento di comunità e di riflessione sulle radici del territorio flegreo e del Mezzogiorno.
+
+![Il battesimo e il varo del gozzo San Michele Arcangelo sulla spiaggia del Nabilah](/images/san-michele/varo-san-michele-battesimo.jpg)
+
+L'appuntamento ha infatti offerto l'occasione per un partecipato **incontro culturale** con la presenza del giornalista e scrittore meridionalista **Pino Aprile**, con il quale da quel giorno è rimasta viva un'intensa e duratura collaborazione.
+
+![L'incontro culturale al Nabilah con lo scrittore e giornalista Pino Aprile](/images/san-michele/incontro-pino-aprile-nabilah.jpg)
+
+## Il «viaggio» in ramo d'ulivo: il simbolo dei neo iscritti
+
+Proprio in occasione del varo è stata presentata la particolare **barra del timone** del San Michele Arcangelo, ricavata da un **ramo di ulivo** nel quale è stata incastonata una **scheggia del Monte San Michele**, luogo in cui la barra fu anche **benedetta**.
+
+> Nel linguaggio marinaro di Monte di Procida la barra del timone prende il nome di *viaggio*: quella del San Michele Arcangelo è diventata il simbolo identitario di Vela Latina Monte di Procida, con cui l'Associazione accoglie in foto tutti i neo iscritti.
+
+![La barra del timone («viaggio») ricavata da un ramo d'ulivo con incastonata la scheggia benedetta del Monte San Michele](/images/san-michele/barra-timone-viaggio-ulivo.jpg)
+
+## Caratteristiche costruttive ufficiali
+
+Le misure originali del gozzo restaurato sono custodite sulla targa incisa su legno che accompagna l'imbarcazione:
+
+![Targa costruttiva incisa su legno del gozzo San Michele Arcangelo](/images/san-michele/targa-caratteristiche-san-michele.jpg)
+
+- **Costruzione**: Anni '60 · Maestro d'ascia Della Ragione (Cappella, Monte di Procida)
+- **Lunghezza fuori tutto (F.T.)**: 5,10 m
+- **Lunghezza fra perpendicolari (Fra pp.)**: 5,08 m
+- **Larghezza baglio massimo (B.M.)**: 1,68 m
+- **Altezza albero**: 5,00 m
+- **Lunghezza antenna**: 7,30 m
+
+Oggi il **San Michele Arcangelo** continua a navigare nelle acque di Monte di Procida e del Canale di Procida, unendo memoria storica, formazione alla voga tradizionale e percorsi di inclusione sociale. Puoi scoprire la scheda completa dell'imbarcazione nella sezione [La Flotta Storica](/associazione).`,
+    coverImage: "/images/san-michele/varo-san-michele-nabilah.jpg",
+    author: "Archivio Storico Vela Latina",
+    category: "Storia & Flotta",
+    published: true,
+    publishedAt: "2026-12-01T10:00:00Z",
+    createdAt: "2026-12-01T10:00:00.000Z",
+    updatedAt: "2026-12-01T10:00:00.000Z",
+  },
   {
     id: "post-anima-legno",
     slug: "anima-di-legno-il-segreto-del-gozzo-flegreo",
@@ -871,24 +945,44 @@ export async function initDb(): Promise<void> {
         }
       }
 
-      // Seed Eventi se vuota
+      // Seed Eventi se vuota + sincronizzazione idempotente eventi editoriali aggiunti
       const existingEvents = await sql`SELECT count(*) FROM eventi;`;
       if (parseInt(existingEvents[0].count) === 0) {
         for (const evt of DEFAULT_EVENTS) {
           await sql`
-            INSERT INTO eventi (id, title, date, location, category, badge, description, image_url, result, published)
-            VALUES (${evt.id}, ${evt.title}, ${evt.date}, ${evt.location}, ${evt.category}, ${evt.badge || null}, ${evt.description}, ${evt.imageUrl || null}, ${evt.result || null}, ${evt.published});
+            INSERT INTO eventi (id, title, date, location, category, badge, description, image_url, result, article_slug, published)
+            VALUES (${evt.id}, ${evt.title}, ${evt.date}, ${evt.location}, ${evt.category}, ${evt.badge || null}, ${evt.description}, ${evt.imageUrl || null}, ${evt.result || null}, ${evt.articleSlug || null}, ${evt.published})
+            ON CONFLICT (id) DO NOTHING;
+          `;
+        }
+      } else {
+        const varoEvent = DEFAULT_EVENTS.find((e) => e.id === "evt-varo-san-michele-2018");
+        if (varoEvent) {
+          await sql`
+            INSERT INTO eventi (id, title, date, location, category, badge, description, image_url, result, article_slug, published)
+            VALUES (${varoEvent.id}, ${varoEvent.title}, ${varoEvent.date}, ${varoEvent.location}, ${varoEvent.category}, ${varoEvent.badge || null}, ${varoEvent.description}, ${varoEvent.imageUrl || null}, ${varoEvent.result || null}, ${varoEvent.articleSlug || null}, ${varoEvent.published})
+            ON CONFLICT (id) DO NOTHING;
           `;
         }
       }
 
-      // Seed Blog se vuota
+      // Seed Blog se vuota + sincronizzazione idempotente articoli storici aggiunti
       const existingPosts = await sql`SELECT count(*) FROM blog_posts;`;
       if (parseInt(existingPosts[0].count) === 0) {
         for (const p of DEFAULT_BLOG_POSTS) {
           await sql`
             INSERT INTO blog_posts (id, slug, title, excerpt, content, cover_image, author, category, published, published_at)
-            VALUES (${p.id}, ${p.slug}, ${p.title}, ${p.excerpt}, ${p.content}, ${p.coverImage || null}, ${p.author}, ${p.category}, ${p.published}, ${p.publishedAt});
+            VALUES (${p.id}, ${p.slug}, ${p.title}, ${p.excerpt}, ${p.content}, ${p.coverImage || null}, ${p.author}, ${p.category}, ${p.published}, ${p.publishedAt})
+            ON CONFLICT DO NOTHING;
+          `;
+        }
+      } else {
+        const varoPost = DEFAULT_BLOG_POSTS.find((p) => p.id === "post-varo-san-michele-2018");
+        if (varoPost) {
+          await sql`
+            INSERT INTO blog_posts (id, slug, title, excerpt, content, cover_image, author, category, published, published_at)
+            VALUES (${varoPost.id}, ${varoPost.slug}, ${varoPost.title}, ${varoPost.excerpt}, ${varoPost.content}, ${varoPost.coverImage || null}, ${varoPost.author}, ${varoPost.category}, ${varoPost.published}, ${varoPost.publishedAt})
+            ON CONFLICT DO NOTHING;
           `;
         }
       }

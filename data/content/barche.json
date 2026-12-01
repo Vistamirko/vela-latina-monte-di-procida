@@ -20,18 +20,18 @@
     "id": "BAR002",
     "nome": "San Michele",
     "tipologia": "Gozzo tradizionale",
-    "foto": "/images/gozzo-san-michele.jpeg",
+    "foto": "/images/san-michele/varo-san-michele-nabilah.jpg",
     "owner": "Associazione Vela Latina Monte di Procida",
     "responsabili": "Antonio Pugliese",
     "ormeggio": "Darsena comunale",
     "stato": "Operativa",
     "assicurazione": "Polizza RC Navigazione e Copertura Terzi 2026",
     "documenti": "Licenza navigazione & stazza tradizionale",
-    "dotazioni": "Vele d’epoca, antenna, remi tradizionali, timone",
+    "dotazioni": "Vela latina (Albero 5,00 m · Antenna 7,30 m), bompresso con testa di lupo intagliata, barra del timone «viaggio» in ramo d'ulivo con scheggia benedetta del Monte San Michele, remi tradizionali",
     "linkCartella": "",
-    "note": "",
+    "note": "Costruito negli anni '60 dal Maestro d'ascia Della Ragione a Cappella (Monte di Procida). Misure targa: L.f.t. 5,10 m · L.pp. 5,08 m · B.m. 1,68 m · Albero 5,00 m · Antenna 7,30 m. Varo post-restauro l'11/11/2018 al Nabilah con incontro culturale insieme a Pino Aprile.",
     "createdAt": "2026-01-01T00:00:00.000Z",
-    "updatedAt": "2026-03-01T00:00:00.000Z"
+    "updatedAt": "2026-12-01T09:35:00.000Z"
   },
   {
     "id": "BAR003",

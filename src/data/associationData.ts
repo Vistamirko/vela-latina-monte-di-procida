@@ -1,3 +1,10 @@
+export interface BoatGalleryPhoto {
+  src: string;
+  caption: string;
+  label?: string;
+  portrait?: boolean;
+}
+
 export interface Boat {
   id: string;
   name: string;
@@ -13,6 +20,8 @@ export interface Boat {
   roleToday: string;
   image: string;
   badge?: string;
+  articleSlug?: string;
+  gallery?: BoatGalleryPhoto[];
 }
 
 export interface ProjectGoal {
@@ -29,6 +38,7 @@ export interface TimelineItem {
   title: string;
   description: string;
   highlight?: boolean;
+  href?: string;
 }
 
 export const FLEET_DATA: Boat[] = [
@@ -90,20 +100,60 @@ export const FLEET_DATA: Boat[] = [
   {
     id: "san-michele-arcangelo",
     name: "San Michele Arcangelo",
-    subtitle: "Il sogno di ogni bambino & inclusione",
+    subtitle: "La testa del lupo, il «viaggio» d'ulivo e l'inclusione",
     category: "Gozzo Partenopeo Classico",
-    year: "Anni '50",
-    length: "5,10 m f.t.",
-    rig: "Vela latina tradizionale",
-    shipyard: "Cantieri Artigiani Napoletani",
+    year: "Anni '60 · Varo post-restauro 11 Nov 2018",
+    length: "5,10 m f.t. · L.pp. 5,08 m · B.m. 1,68 m",
+    rig: "Vela latina (Albero 5,00 m · Antenna 7,30 m)",
+    shipyard: "Maestro d'ascia Della Ragione (Cappella, Monte di Procida)",
     description:
-      "Ripristinato con il supporto appassionato del capitano Domenico Scotto di Santolo. L'armamento velico è stato donato dai discendenti del capitano Luigi Scotto D'Antuono, mentre albero e bompresso provengono dai lasciti del nostromo Salvatore Coppola.",
+      "Costruito negli anni '60 dal Maestro d'ascia Della Ragione a Cappella, frazione di Monte di Procida, è stato restaurato recuperando l'armo a vela latina con il supporto del capitano Domenico Scotto di Santolo e i lasciti del capitano Luigi Scotto D'Antuono e del nostromo Salvatore Coppola. L'11 novembre 2018 il suo varo al Nabilah è stato celebrato con un incontro culturale insieme allo scrittore meridionalista Pino Aprile.",
     curiosity:
-      "È la barca eletta per il programma Inclusione Mare: ha ospitato i corsi speciali di voga per bambini e ragazzi con bisogni speciali del Centro Serapide.",
+      "Sulla coperta prodiera una testa di lupo intagliata fa da fermo al bompresso, in onore del noto pescatore proprietario del gozzo che portava questo soprannome. Al varo fu presentata la barra del timone («viaggio» in montese) in ramo d'ulivo con incastonata una scheggia benedetta del Monte San Michele, oggi simbolo con cui si accolgono in foto i neo iscritti. È inoltre la barca eletta per il programma Inclusione Mare con il Centro Serapide.",
     roleToday:
-      "Nave-scuola per l'addestramento alla voga dei giovani aspiranti allievi marittimi e per iniziative di solidarietà sociale.",
-    image: "/images/gozzo-san-michele.jpeg",
-    badge: "Progetto Inclusione Centro Serapide",
+      "Nave-scuola per la voga tradizionale, testimone identitario dell'Associazione e protagonista delle iniziative di solidarietà sociale.",
+    image: "/images/san-michele/varo-san-michele-nabilah.jpg",
+    badge: "Varo Nabilah 2018 · Inclusione Mare",
+    articleSlug: "varo-gozzo-san-michele-nabilah-storia-viaggio",
+    gallery: [
+      {
+        src: "/images/san-michele/varo-san-michele-nabilah.jpg",
+        label: "Il Varo al Nabilah",
+        caption: "11 novembre 2018: il gozzo San Michele Arcangelo armato a vela latina sulla spiaggia del Nabilah dopo il restauro.",
+      },
+      {
+        src: "/images/san-michele/varo-san-michele-battesimo.jpg",
+        label: "Il Battesimo",
+        caption: "Il momento del varo e del battesimo sulla spiaggia, con la barra d'ulivo poggiata a bordo davanti alla comunità flegrea.",
+      },
+      {
+        src: "/images/san-michele/testa-di-lupo-bompresso.jpg",
+        label: "La Testa del Lupo",
+        caption: "La testa di lupo intagliata sulla coperta prodiera come fermo al bompresso, in onore del vecchio pescatore soprannominato «il Lupo».",
+        portrait: true,
+      },
+      {
+        src: "/images/san-michele/barra-timone-viaggio-ulivo.jpg",
+        label: "Il «Viaggio» d'Ulivo",
+        caption: "La barra del timone («viaggio») ricavata da un ramo d'ulivo con incastonata una scheggia benedetta del Monte San Michele, simbolo di benvenuto per i neo soci.",
+        portrait: true,
+      },
+      {
+        src: "/images/san-michele/incontro-pino-aprile-nabilah.jpg",
+        label: "Con Pino Aprile",
+        caption: "L'incontro culturale al Nabilah in occasione del varo con il giornalista e scrittore meridionalista Pino Aprile.",
+      },
+      {
+        src: "/images/san-michele/targa-caratteristiche-san-michele.jpg",
+        label: "Targa Tecnica",
+        caption: "Targa costruttiva incisa su legno: L.f.t. 5,10 m · L.pp. 5,08 m · B.m. 1,68 m · Albero 5,00 m · Antenna 7,30 m.",
+      },
+      {
+        src: "/images/gozzo-san-michele.jpeg",
+        label: "In Navigazione",
+        caption: "Il gozzo San Michele Arcangelo impegnato nelle uscite in mare e nelle attività didattiche e di inclusione.",
+      },
+    ],
   },
   {
     id: "torpediniera-delle-antille",
@@ -226,6 +276,14 @@ export const TIMELINE_DATA: TimelineItem[] = [
     year: "2018",
     title: "Il cinema d'autore",
     description: "San Giuda Taddeo compare sul grande schermo nelle scenografie del film 'The Happy Prince - L'ultimo ritratto di Oscar Wilde'.",
+  },
+  {
+    year: "11 Nov 2018",
+    title: "Varo del San Michele Arcangelo al Nabilah",
+    description:
+      "Dopo il restauro e il recupero dell'armo a vela latina del gozzo anni '60 del Maestro d'ascia Della Ragione di Cappella, il varo al Nabilah diventa un incontro culturale con Pino Aprile e inaugura il «viaggio» in ramo d'ulivo con scheggia benedetta del Monte San Michele.",
+    highlight: true,
+    href: "/blog/varo-gozzo-san-michele-nabilah-storia-viaggio",
   },
   {
     year: "2020",

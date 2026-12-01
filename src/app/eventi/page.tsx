@@ -250,6 +250,15 @@ export default async function EventiPage() {
                 <p className="text-xs sm:text-sm text-slate-700 font-light mt-1 leading-relaxed">
                   {item.description}
                 </p>
+                {item.href && (
+                  <Link
+                    href={item.href}
+                    className="inline-flex items-center gap-1.5 mt-2.5 text-[11px] font-mono uppercase tracking-wider text-[#1b5b80] hover:text-[#0a1c2a] font-bold transition-colors"
+                  >
+                    <span>Leggi il racconto e sfoglia le foto</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                )}
               </div>
             ))}
           </div>

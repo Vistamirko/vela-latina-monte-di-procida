@@ -50,26 +50,34 @@ export default function MarkdownRenderer({ content, className = "" }: MarkdownRe
       const fullMatch = match[0];
 
       if (fullMatch.startsWith("![")) {
-        // Immagine
+        // Immagine inline
         const alt = match[2];
         const src = match[3];
         parts.push(
-          <span key={key++} className="block my-6 overflow-hidden rounded-xs border border-slate-200">
+          <span key={key++} className="block my-6 overflow-hidden rounded-xs border border-slate-200 bg-[#fbfaf6]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={src} alt={alt || "Immagine"} className="w-full h-auto object-cover max-h-[500px]" />
-            {alt && <span className="block text-xs text-center text-slate-500 py-2 italic font-serif">{alt}</span>}
+            <img
+              src={src}
+              alt={alt || "Immagine"}
+              className="w-auto max-w-full max-h-[560px] h-auto mx-auto object-contain"
+            />
+            {alt && (
+              <span className="block text-xs text-center text-slate-600 px-4 py-2.5 italic font-serif border-t border-slate-200/80 bg-white">
+                {alt}
+              </span>
+            )}
           </span>
         );
       } else if (fullMatch.startsWith("[")) {
         // Link
         const label = match[2];
         const href = match[3];
+        const isExternal = /^https?:\/\//i.test(href);
         parts.push(
           <a
             key={key++}
             href={href}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
             className="text-[#1b5b80] underline font-medium hover:text-[#0a1c2a] transition-colors"
           >
             {label}
@@ -175,6 +183,31 @@ export default function MarkdownRenderer({ content, className = "" }: MarkdownRe
                 </li>
               ))}
             </ol>
+          );
+        }
+
+        // Blocco Immagine autonoma (![didascalia](url))
+        const standaloneImgMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+        if (standaloneImgMatch) {
+          const alt = standaloneImgMatch[1];
+          const src = standaloneImgMatch[2];
+          return (
+            <figure
+              key={blockIdx}
+              className="my-8 overflow-hidden rounded-xs border border-slate-200 bg-[#fbfaf6] shadow-xs"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={src}
+                alt={alt || "Immagine"}
+                className="w-auto max-w-full max-h-[580px] h-auto mx-auto object-contain"
+              />
+              {alt && (
+                <figcaption className="text-xs sm:text-sm text-center text-slate-600 px-4 py-3 italic font-serif border-t border-slate-200/80 bg-white">
+                  {alt}
+                </figcaption>
+              )}
+            </figure>
           );
         }
 
