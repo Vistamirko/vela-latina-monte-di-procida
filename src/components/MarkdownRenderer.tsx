@@ -186,6 +186,37 @@ export default function MarkdownRenderer({ content, className = "" }: MarkdownRe
           );
         }
 
+        // Blocco Video YouTube autonomo: [Didascalia](https://youtube...) oppure URL diretto
+        const ytLinkMatch = trimmed.match(
+          /^(?:\[([^\]]+)\]\()?(https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([a-zA-Z0-9_-]{11})(?:[^\s)]*)?)\)?$/
+        );
+        if (ytLinkMatch) {
+          const caption = ytLinkMatch[1] || "Video YouTube";
+          const videoId = ytLinkMatch[3];
+          return (
+            <figure
+              key={blockIdx}
+              className="my-8 overflow-hidden rounded-xs border border-slate-200 bg-[#fbfaf6] shadow-xs"
+            >
+              <div className="relative w-full aspect-video bg-slate-950">
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+                  title={caption}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  loading="lazy"
+                  className="absolute inset-0 w-full h-full border-0"
+                />
+              </div>
+              {ytLinkMatch[1] && (
+                <figcaption className="text-xs sm:text-sm text-center text-slate-600 px-4 py-3 italic font-serif border-t border-slate-200/80 bg-white">
+                  {caption}
+                </figcaption>
+              )}
+            </figure>
+          );
+        }
+
         // Blocco Immagine autonoma (![didascalia](url))
         const standaloneImgMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
         if (standaloneImgMatch) {
