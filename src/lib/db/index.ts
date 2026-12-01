@@ -179,6 +179,52 @@ const DEFAULT_EVENTS: EventItem[] = [
 
 const DEFAULT_BLOG_POSTS: BlogPost[] = [
   {
+    id: "post-greci-san-montano-2019",
+    slug: "greci-a-san-montano-impresa-janara-rai1-paesi-che-vai",
+    title: "Greci a San Montano: la traversata di Janara fino a Ischia per Rai 1 «Paesi che vai»",
+    excerpt:
+      "Il 17 settembre 2019 Janara ha navigato per quasi 6 ore e 32 km da Monte di Procida alla Baia di San Montano a Ischia per raccontare su Rai 1 l'arrivo dei Greci all'Oracolo di Pithecusa.",
+    content: `Un'altra impresa memorabile per **Vela Latina Monte di Procida**: il **17 settembre 2019** l'ammiraglia **Janara** ha compiuto la traversata da **Monte di Procida** fino alla splendida **Baia di San Montano**, sull'isola di **Ischia**, lungo una rotta di **quasi 6 ore di navigazione e 32 chilometri** per partecipare alle riprese del programma di **Rai 1 «Paesi che vai»**, condotto da **Livio Leonardi**.
+
+## La rotta di 32 km e l'equipaggio di Janara
+
+A condurre il gozzo tradizionale attraverso il Canale di Procida e fino alla costa nord-occidentale d'Ischia è stato l'equipaggio composto da **Antonio Pugliese** e **Antonio Ramaglia**, con la speciale partecipazione del **Capitano Ciro Spinelli**.
+
+![Il gozzo Janara ormeggiato a vela spiegata nelle acque cristalline della Baia di San Montano a Ischia](/images/greci-san-montano/janara-baia-san-montano.jpg)
+
+Il Capitano Spinelli ha guidato la navigazione per molte ore, tenendo costantemente alto il livello di attenzione e di allegria a bordo grazie a una serie continua di racconti tratti dalla sua lunga, variegata e appassionante carriera sul mare.
+
+## L'arrivo dei Greci all'Oracolo di Pithecusa
+
+Ospiti a bordo di **Janara** e autentiche protagoniste della puntata televisiva — in onda con l'avvio della nuova stagione di *Paesi che vai* — sono state **Cyntia Passeggio**, **Teresa Romeo**, **Simona Scotto Di Carlo** e **Francesca Sincero**.
+
+![Le protagoniste e l'equipaggio in abiti greci antichi per la rievocazione dell'arrivo dei Greci presso l'Oracolo di Pithecusa](/images/greci-san-montano/protagonisti-oracolo-pithecusa.jpg)
+
+Indossando abiti in stile greco antico, le protagoniste hanno interpretato diversi ruoli nella rievocazione scenica dell'**arrivo dei Greci presso l'Oracolo di Pithecusa**, trasformando la cornice naturale della Baia di San Montano e la vela bianca di Janara in un quadro vivo tra storia, mito e tradizione marinara.
+
+## Lavoro di squadra e magia in mare aperto
+
+Dal punto di vista strettamente tecnico-nautico si è trattato di una vera impresa, vista la distanza percorsa in mare aperto. Oltre ai tre uomini di equipaggio in navigazione, è stato fondamentale il supporto logistico a terra assicurato dal **Direttore Claudio Fasano**, da **Michele Amodio** e da **Antonio Gerardo Mancino**.
+
+![Momenti di navigazione e allegria a bordo di Janara durante la traversata di 32 km verso Ischia](/images/greci-san-montano/traversata-a-bordo-janara.jpg)
+
+Durante la traversata il mare ha regalato anche un incontro suggestivo: diversi **pesci rondine** avvistati mentre si libravano sulla superficie dell'acqua lungo la scia del gozzo.
+
+> Una giornata piena di emozione, allegria e amicizia che ricorda come, dietro ogni grande avventura in mare, ci sia tanto lavoro dietro le quinte — spesso invisibile, ma indispensabile. È sempre una squadra a vincere.
+
+---
+
+- **Galleria fotografica completa dell'evento**: [Guarda l'album su Google Foto](https://photos.app.goo.gl/gFyWiAMvhAF4DkT79)
+- **Fonte archivio stampa**: [Monte di Procida (18 settembre 2019)](https://www.montediprocida.com/wp/2019/09/greci-a-san-montano-ennesima-impresa-di-vela-latina-monte-di-procida/)`,
+    coverImage: "/images/greci-san-montano/gruppo-abiti-greci-baia-san-montano.jpg",
+    author: "Archivio Storico Vela Latina",
+    category: "Cinema, TV & Imprese",
+    published: true,
+    publishedAt: "2026-12-01T10:30:00Z",
+    createdAt: "2026-12-01T10:30:00.000Z",
+    updatedAt: "2026-12-01T10:30:00.000Z",
+  },
+  {
     id: "post-varo-san-michele-2018",
     slug: "varo-gozzo-san-michele-nabilah-storia-viaggio",
     title: "11 Novembre 2018: il varo del San Michele Arcangelo, la testa del lupo e il «viaggio» d'ulivo",
@@ -977,13 +1023,19 @@ export async function initDb(): Promise<void> {
           `;
         }
       } else {
-        const varoPost = DEFAULT_BLOG_POSTS.find((p) => p.id === "post-varo-san-michele-2018");
-        if (varoPost) {
-          await sql`
-            INSERT INTO blog_posts (id, slug, title, excerpt, content, cover_image, author, category, published, published_at)
-            VALUES (${varoPost.id}, ${varoPost.slug}, ${varoPost.title}, ${varoPost.excerpt}, ${varoPost.content}, ${varoPost.coverImage || null}, ${varoPost.author}, ${varoPost.category}, ${varoPost.published}, ${varoPost.publishedAt})
-            ON CONFLICT DO NOTHING;
-          `;
+        const editorialPostIds = [
+          "post-varo-san-michele-2018",
+          "post-greci-san-montano-2019",
+        ];
+        for (const postId of editorialPostIds) {
+          const post = DEFAULT_BLOG_POSTS.find((p) => p.id === postId);
+          if (post) {
+            await sql`
+              INSERT INTO blog_posts (id, slug, title, excerpt, content, cover_image, author, category, published, published_at)
+              VALUES (${post.id}, ${post.slug}, ${post.title}, ${post.excerpt}, ${post.content}, ${post.coverImage || null}, ${post.author}, ${post.category}, ${post.published}, ${post.publishedAt})
+              ON CONFLICT DO NOTHING;
+            `;
+          }
         }
       }
 

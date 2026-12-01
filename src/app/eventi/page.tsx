@@ -190,6 +190,19 @@ export default async function EventiPage() {
               <div className="flex items-start gap-3">
                 <Tv className="w-4 h-4 text-[#0a1c2a] mt-1 shrink-0" />
                 <div>
+                  <strong className="text-[#0a1c2a]">Rai 1 · “Paesi che vai” (2019)</strong>:
+                  Traversata di 32 km e quasi 6 ore a bordo di Janara fino alla Baia di San Montano a Ischia per la rievocazione dell&apos;arrivo dei Greci a Pithecusa condotta da Livio Leonardi.{" "}
+                  <Link
+                    href="/blog/greci-a-san-montano-impresa-janara-rai1-paesi-che-vai"
+                    className="text-[#1b5b80] font-semibold underline hover:text-[#0a1c2a]"
+                  >
+                    Leggi il racconto →
+                  </Link>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <Tv className="w-4 h-4 text-[#0a1c2a] mt-1 shrink-0" />
+                <div>
                   <strong className="text-[#0a1c2a]">Rai 1 · “Linea Blu”</strong>
                   : Ampio servizio condotto da Donatella Bianchi dedicato alla
                   tradizione del gozzo flegreo e alla rinascita della vela latina
