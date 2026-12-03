@@ -98,6 +98,22 @@ function writeLocalJson<T>(filename: string, data: T): void {
 
 const DEFAULT_EVENTS: EventItem[] = [
   {
+    id: "evt-assemblea-soci-chiar-di-luna-2026",
+    title: "Assemblea Annuale dei Soci & Progetti 2027",
+    date: "13 Dicembre 2026 · ore 10:30",
+    location: "Al Chiar di Luna · Monte di Procida",
+    category: "manifestazione",
+    badge: "Aperto a Soci e Ospiti",
+    description:
+      "Incontro aperto a soci, sostenitori, sponsor e a chi vuole conoscere Vela Latina Monte di Procida: bilancio del 2026, programmi e grandi rotte del 2027, presentazione del nuovo sito, rinnovo tessere, visite al Piccolo Museo del Mare e pranzo conviviale.",
+    imageUrl: "/images/attivita/voga-in-piedi-tramonto.jpg",
+    result: "Prenotazioni entro il 9 Dicembre",
+    articleSlug: "assemblea-soci-13-dicembre-al-chiar-di-luna-progetti-2027",
+    published: true,
+    createdAt: "2026-12-03T10:30:00.000Z",
+    updatedAt: "2026-12-03T10:30:00.000Z",
+  },
+  {
     id: "evt-varo-san-michele-2018",
     title: "Varo del Gozzo San Michele Arcangelo al Nabilah",
     date: "11 Novembre 2018",
@@ -178,6 +194,116 @@ const DEFAULT_EVENTS: EventItem[] = [
 ];
 
 const DEFAULT_BLOG_POSTS: BlogPost[] = [
+  {
+    id: "post-assemblea-soci-chiar-di-luna-2026",
+    slug: "assemblea-soci-13-dicembre-al-chiar-di-luna-progetti-2027",
+    title: "Domenica 13 Dicembre Al Chiar di Luna: un anno di mare, il Piccolo Museo e le rotte del 2027",
+    excerpt:
+      "Soci, amici, sponsor e curiosi sono invitati domenica 13 dicembre alle 10:30 Al Chiar di Luna per l'Assemblea annuale di Vela Latina Monte di Procida: bilancio del 2026, progetti e rassegne 2027, visite al Piccolo Museo del Mare e pranzo conviviale.",
+    content: `C'è un momento dell'anno in cui si ammainano le vele, si tirano le somme del cammino percorso e si traccia insieme la rotta dei mesi a venire. **Domenica 13 dicembre 2026, a partire dalle ore 10:30**, l'**Associazione Vela Latina Monte di Procida** vi aspetta nella splendida cornice di **«Al Chiar di Luna»** per l'annuale **Assemblea dei Soci** e la presentazione dei progetti e degli eventi 2027.
+
+È un appuntamento pensato per i nostri **soci, sostenitori, simpatizzanti e sponsor**, ma con le porte spalancate anche a **chi ancora non ci conosce**: cittadini flegrei, famiglie, curiosi, amanti del mare e realtà del territorio che desiderano scoprire da vicino chi siamo, come custodiamo la tradizione del gozzo a vela latina e come nascano, grazie alla passione collettiva, le iniziative che animano Acquamorta e il Canale di Procida.
+
+![Locandina ufficiale dell'Assemblea dei Soci di domenica 13 dicembre 2026 Al Chiar di Luna](/images/assemblea-2026/locandina-assemblea-13-dicembre-2026.jpg)
+
+## Perché esserci: anche se è la prima volta che ci incontri
+
+Dopo l'inaugurazione, nel **dicembre 2025**, della nostra sede **«Il Piccolo Museo del Mare»** — ricavata in un tipico *monazeno* a due passi dal porticciolo di Acquamorta (Via Marconi n. 80) — il 2026 è stato un anno straordinario per partecipazione, incontri e apprezzamenti ricevuti. Un risultato reso possibile dal sostegno e dalla presenza viva della comunità, che ci spinge a proseguire con ancora maggiore determinazione nel solco tracciato.
+
+Se ami il mare, le barche in legno, la storia dei Campi Flegrei o la cultura marinaresca — riconosciuta dalla Regione Campania nell'Inventario del Patrimonio Culturale Immateriale — la mattina del 13 dicembre sarà l'occasione ideale per conoscerci dal vivo, ascoltare i protagonisti delle nostre attività e scoprire come salire a bordo del 2027, come socio, volontario o partner sostenitore.
+
+## La scaletta dell'Assemblea (dalle ore 10:30)
+
+La mattinata seguirà una scaletta chiara e partecipata, in linea con lo statuto associativo e aperta al contributo dei presenti:
+
+1. **Saluti istituzionali e apertura dei lavori** — introduzione della Presidenza e del coordinamento associativo per accogliere soci, ospiti e sponsor.
+2. **Il racconto del 2026** — illustrazione delle attività nautiche, culturali e sociali svolte durante l'anno appena trascorso, con gli interventi diretti dei soci che le hanno curate.
+3. **Programmazione, eventi e obiettivi 2027** — presentazione e condivisione delle iniziative in mare, dei restauri e del calendario culturale del Piccolo Museo del Mare, con la parola ai referenti di ciascun progetto.
+4. **Presentazione del nuovo sito web e dei servizi digitali** — uno spazio dedicato alla nuova casa online di Vela Latina Monte di Procida, al Giornale di Bordo e agli strumenti semplificati per iscrizioni e rinnovi.
+5. **Rendiconto e previsione di spesa** — presentazione e approvazione del bilancio corrente e della previsione di spesa per il 2027, esposti dal Tesoriere **Claudio Fasano**.
+6. **Tesseramento 2027 e dialogo con gli Sponsor** — spazio dedicato al rinnovo della **Tessera 2027**, alle nuove iscrizioni e al confronto sia con gli **Sponsor consolidati** sia con nuovi sostenitori interessati ad affiancare le nostre iniziative.
+
+## Un 2026 da ricordare: dieci incontri nel Piccolo Museo del Mare e tanto mare vivo
+
+Dal giorno dell'apertura del Piccolo Museo del Mare, la sede di Acquamorta si è trasformata in un laboratorio vivo di storie, arte, libri e mare. Nel corso del **2026** abbiamo realizzato e ospitato **dieci appuntamenti culturali** di grande partecipazione, affiancati dalle uscite in mare, dai corsi e dalla cura costante dei nostri gozzi storici:
+
+- **24 gennaio** — Presentazione del libro di **Padre Girolamo**, a cura di Mara Chiocca.
+- **13 febbraio** — Proiezione del documentario e incontro con il dott. **Pino Centomani**.
+- **28 febbraio – 7 marzo** — Mostra fotografica *«Notte della Lampara»*, a cura di Sonia Gervasio.
+- **28 marzo** — Presentazione del libro *«Disabilità Controcorrente»* di **Salvatore Cimmino**.
+- **8 maggio** — Presentazione del libro *«Io Respiro Mare»* con **Mirko Vista** e il Laboratorio Cumano.
+- **23 maggio** — Presentazione del libro *«Il Moto e la Quiete»* di **Luigi Antonio Coppola**, a cura di Valeria Spinelli.
+- **Incontro d'autore** — Evento con **Franco Lillini** dedicato a *«Cora e Zefera»*.
+- **Storia e mare** — Presentazione del libro *«Caracciolo»* di **Sylvie Mollard**, a cura di Valeria Spinelli.
+- **23 ottobre** — Giornata dedicata ai bambini con *«Blu, in Viaggio con lo Squalo»*, a cura di Maria Cianniello.
+- **21 e 28 novembre** — Rassegna *«Donne a bordo – L'eredità delle donne 2026»*, a cura di Maria Cianniello.
+
+## Le grandi rotte e i progetti del 2027
+
+Guardando al nuovo anno, il vento soffia verso traguardi ambiziosi che uniscono tradizione marinaresca, grandi manifestazioni veliche, scuola, ricerca e territorio:
+
+- **Riarmo e varo della lancia «Ludovico Quandel»** — completamento del restauro e ritorno in mare della nostra imbarcazione storica, fiore all'occhiello della flotta insieme a *Janara* e *San Michele Arcangelo*.
+- **Les Voiles Latines de Saint-Tropez (maggio 2027)** — il ritorno della marineria montese e del nostro equipaggio nella più prestigiosa vetrina internazionale della vela latina.
+- **Operazione Quandel (luglio 2027) e recupero della Spada Quandel** — la storica traversata tra Monte di Procida e Gaeta, affiancata dalle iniziative per il **120° Anniversario dell'Autonomia del Comune di Monte di Procida**.
+- **Palio Marinaro dell'Assunta e Trofeo delle Nereidi (agosto 2027)** — la grande festa della voga e della vela tradizionale nelle acque di casa.
+- **Barcolana di Trieste (ottobre 2027)** — portare i colori e l'armo tradizionale di Monte di Procida sulla linea di partenza della regata più affollata del mondo.
+- **Scuole, territorio e ricerca** — corsi di vela e voga per ragazzi in collaborazione con gli istituti scolastici, iniziative con i gozzi *Janara* e *San Michele* anche sul **Lago Fusaro** presso la Casina Vanvitelliana, presenza agli eventi dei **Beni Immateriali della Campania** e collaborazione con il **Parco Regionale dei Campi Flegrei** per la scansione del Lago d'Averno.
+- **Il Piccolo Museo del Mare sempre più aperto** — nuovi turni di apertura, racconti delle ancore, laboratori di nodologia e percorsi didattici pensati per scuole, famiglie e visitatori.
+
+## La stagione culturale 2027 al «Piccolo Museo del Mare»
+
+Anche sul fronte culturale il calendario in costruzione per il 2027 è ricchissimo e mette in dialogo arte, fotografia, scienza, storia navale e letteratura del mare. Ecco le iniziative in programma nella nostra sede di Acquamorta:
+
+### Mostre, fotografia ed esposizioni
+
+- **Personale di Assunta (Susy) Schiappapietra** — *«Fotografia e scultura, un viaggio intimo, la relazione con il mare e le sue profondità, l'abisso del mare e dell'anima»*.
+- **Mostra fotografica del Cap. Giovanni Schiano**, a cura di Lucia Scotto.
+- **Mostra fotografica di Maurizio Silva**, a cura di Susy Schiappapietra.
+- **Mostra mineralogica del Cap. Mauro Marchelli**, a cura di Domenico Spinelli.
+- **Esposizione di bandiere di Luca Marchelli**, a cura del Dir. Claudio Fasano.
+- **«Mostra delle Sirene» di Barbara Melcarne – SpazioArte**, a cura di Susy Schiappapietra.
+- **Rassegne d'arte** dedicate a **Salvatore Mavaro**, **Michele Masticella** e **Giusy Ercole**, a cura di Michela Vasselli.
+
+### Libri, documentari e incontri d'autore
+
+- **«Sulla Rotta dei Leudi»** con il Prof. **Giuseppe Piccioli Resta**, a cura di Mirko Vista.
+- **«L'Arte Marinaresca»**, presentazione del volume a cura del Dir. Claudio Fasano e Michele Petrone.
+- **«L'Inaffondabile»** di **Attilio D'Arielli e Giuseppe Tecce**, a cura di Domenico Spinelli.
+- **«Evolvere – Un modello per sopravvivere all'Estinzione»** del Prof. Ing. **Luigi Gallo**.
+- **«Procida non deve Morire»** di **Bruno Linardo**, a cura di Mirko Vista.
+- **«Estasi Totale»**, libro e poesie di **Biagio Impesi**, a cura di Michele Petrone e Antonio Mancino.
+- **Incontro con Lidia Sella**, a cura di Maria Cianniello.
+- **Proiezione del documentario di Pino Cannas**, a cura di Domenico Spinelli.
+- **Presentazioni e dialoghi d'autore** con **Pasquale Mancino** (a cura di Romi Scotto), **Francesco Escalona** (a cura di Valeria Spinelli), **Mimmo Grasso** presso il Laboratorio delle Arti (Antonio Mancino e Valeria Spinelli), **Giovanni Ajmonte CAT – Andrea Cafà** (a cura di Michela Vasselli e Piro), *«Ditirambo»* di **Antonio Scarpa** (a cura di Franco Iannuzzi) e il libro dell'**Avv. Parascandola** (a cura di Michele Petrone e Antonio Pugliese).
+
+## Visite al «Piccolo Museo del Mare» e pranzo conviviale
+
+La giornata del 13 dicembre non sarà soltanto un momento di assemblea, ma una vera festa di comunità. Chi desidera scoprire dal vivo i cimeli, i modelli di ancore, le vele in cotone e gli strumenti d'epoca della nostra sede in **Via Marconi 80 (loc. Acquamorta)** potrà prenotare la **visita guidata al Piccolo Museo del Mare** in due fasce orarie dedicate:
+
+- **Mattina**: dalle ore **9:30 alle 10:30** (prima dell'inizio dell'Assemblea)
+- **Pomeriggio**: dalle ore **16:00 alle 18:00**
+
+Alle **ore 13:00**, conclusi i lavori dell'Assemblea, il *convivium* proseguirà a tavola presso il ristorante panoramico **Novilunio Miramare** di **Al Chiar di Luna**, con un **menù cortesia dedicato a € 30,00** (entrée dello chef, selezione di antipasti di mare, mezzi paccheri con ragù di crostacei, dolcetto delle feste, soft drink e vini Falanghina e Aglianico della *Tenuta Matilde Zasso*).
+
+![Menù del pranzo conviviale di domenica 13 dicembre 2026 presso il ristorante Novilunio Miramare Al Chiar di Luna](/images/assemblea-2026/menu-pranzo-13-dicembre-2026.jpg)
+
+## Come partecipare, prenotazioni e Tessera 2027
+
+> «Senza il vostro prezioso sostegno e la vostra presenza, le nostre attività non potrebbero avere i risultati conseguiti. Vi aspettiamo domenica 13 dicembre Al Chiar di Luna per scrivere insieme il 2027 di Vela Latina Monte di Procida.»
+
+- **Quando**: Domenica **13 dicembre 2026**, ore **10:30** (pranzo dalle ore **13:00**; visite al Museo **9:30–10:30** e **16:00–18:00**).
+- **Dove**: **Al Chiar di Luna** (Ristorante Novilunio Miramare), Monte di Procida · Visite al *Piccolo Museo del Mare* in Via Marconi 80, Acquamorta.
+- **Prenotazione obbligatoria entro mercoledì 9 dicembre**: sia per il **pranzo conviviale** sia per la **visita al Piccolo Museo del Mare**, contattare la socia **Rosaria Lucci** al numero [333 162 2716](tel:+393331622716) (anche su WhatsApp).
+- **Coordinate IBAN per rinnovo/iscrizione 2027 e prenotazione pranzo**: intestato a **APS Vela Latina Monte di Procida** — IBAN **IT61P0306909606100000405783**.
+- **Online sul nostro sito**: puoi già scoprire [i nostri progetti strategici](/progetti), conoscere [la flotta storica](/associazione), compilare il modulo [Diventa Socio](/diventa-socio) o procedere al [Rinnovo Tessera 2027](/rinnovo-tessera).`,
+    coverImage: "/images/attivita/voga-in-piedi-tramonto.jpg",
+    author: "Vela Latina Monte di Procida",
+    category: "Eventi & Comunità",
+    published: true,
+    publishedAt: "2026-12-03T10:30:00Z",
+    createdAt: "2026-12-03T10:30:00.000Z",
+    updatedAt: "2026-12-03T10:30:00.000Z",
+  },
   {
     id: "post-tesori-sommersi-canale-procida-2019",
     slug: "nuovi-tesori-sommersi-nel-canale-di-procida-relitto-colonne",
@@ -1048,13 +1174,19 @@ export async function initDb(): Promise<void> {
           `;
         }
       } else {
-        const varoEvent = DEFAULT_EVENTS.find((e) => e.id === "evt-varo-san-michele-2018");
-        if (varoEvent) {
-          await sql`
-            INSERT INTO eventi (id, title, date, location, category, badge, description, image_url, result, article_slug, published)
-            VALUES (${varoEvent.id}, ${varoEvent.title}, ${varoEvent.date}, ${varoEvent.location}, ${varoEvent.category}, ${varoEvent.badge || null}, ${varoEvent.description}, ${varoEvent.imageUrl || null}, ${varoEvent.result || null}, ${varoEvent.articleSlug || null}, ${varoEvent.published})
-            ON CONFLICT (id) DO NOTHING;
-          `;
+        const editorialEventIds = [
+          "evt-varo-san-michele-2018",
+          "evt-assemblea-soci-chiar-di-luna-2026",
+        ];
+        for (const eventId of editorialEventIds) {
+          const evt = DEFAULT_EVENTS.find((e) => e.id === eventId);
+          if (evt) {
+            await sql`
+              INSERT INTO eventi (id, title, date, location, category, badge, description, image_url, result, article_slug, published)
+              VALUES (${evt.id}, ${evt.title}, ${evt.date}, ${evt.location}, ${evt.category}, ${evt.badge || null}, ${evt.description}, ${evt.imageUrl || null}, ${evt.result || null}, ${evt.articleSlug || null}, ${evt.published})
+              ON CONFLICT (id) DO NOTHING;
+            `;
+          }
         }
       }
 
@@ -1073,6 +1205,7 @@ export async function initDb(): Promise<void> {
           "post-varo-san-michele-2018",
           "post-greci-san-montano-2019",
           "post-tesori-sommersi-canale-procida-2019",
+          "post-assemblea-soci-chiar-di-luna-2026",
         ];
         for (const postId of editorialPostIds) {
           const post = DEFAULT_BLOG_POSTS.find((p) => p.id === postId);

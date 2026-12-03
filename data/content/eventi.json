@@ -1,5 +1,20 @@
 [
   {
+    "id": "evt-assemblea-soci-chiar-di-luna-2026",
+    "title": "Assemblea Annuale dei Soci & Progetti 2027",
+    "date": "13 Dicembre 2026 · ore 10:30",
+    "location": "Al Chiar di Luna · Monte di Procida",
+    "category": "manifestazione",
+    "badge": "Aperto a Soci e Ospiti",
+    "description": "Incontro aperto a soci, sostenitori, sponsor e a chi vuole conoscere Vela Latina Monte di Procida: bilancio del 2026, programmi e grandi rotte del 2027, presentazione del nuovo sito, rinnovo tessere, visite al Piccolo Museo del Mare e pranzo conviviale.",
+    "imageUrl": "/images/attivita/voga-in-piedi-tramonto.jpg",
+    "result": "Prenotazioni entro il 9 Dicembre",
+    "articleSlug": "assemblea-soci-13-dicembre-al-chiar-di-luna-progetti-2027",
+    "published": true,
+    "createdAt": "2026-12-03T10:30:00.000Z",
+    "updatedAt": "2026-12-03T10:30:00.000Z"
+  },
+  {
     "id": "evt-varo-san-michele-2018",
     "title": "Varo del Gozzo San Michele Arcangelo al Nabilah",
     "date": "11 Novembre 2018",
