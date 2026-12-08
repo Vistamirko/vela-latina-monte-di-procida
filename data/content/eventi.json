@@ -15,6 +15,21 @@
     "updatedAt": "2026-12-03T10:30:00.000Z"
   },
   {
+    "id": "evt-ischia-porto-167-anniversario-2021",
+    "title": "167° Anniversario dell'Apertura del Porto di Ischia · Janara a Vela",
+    "date": "17–18 Settembre 2021",
+    "location": "Porto di Ischia (NA)",
+    "category": "manifestazione",
+    "badge": "Ingresso Storico a Vela",
+    "description": "Partita da Monte di Procida il 17 settembre a vele spiegate, Janara inaugura il 167° anniversario del Porto di Ischia: prima barca a vela dopo innumerevoli anni a compiere interamente a vela atterraggio, ingresso e ormeggio, dando avvio all'amicizia con la comunità ischitana e la Lega Navale locale.",
+    "imageUrl": "/images/ischia-porto-2021/janara-ingresso-canale-porto-ischia.jpg",
+    "result": "Ingresso a Vela & Gemellaggio",
+    "articleSlug": "18-settembre-2021-janara-167-anniversario-apertura-porto-di-ischia",
+    "published": true,
+    "createdAt": "2026-12-08T18:00:00.000Z",
+    "updatedAt": "2026-12-08T18:00:00.000Z"
+  },
+  {
     "id": "evt-varo-san-michele-2018",
     "title": "Varo del Gozzo San Michele Arcangelo al Nabilah",
     "date": "11 Novembre 2018",

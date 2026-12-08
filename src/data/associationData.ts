@@ -21,6 +21,7 @@ export interface Boat {
   image: string;
   badge?: string;
   articleSlug?: string;
+  articleLabel?: string;
   gallery?: BoatGalleryPhoto[];
 }
 
@@ -54,11 +55,44 @@ export const FLEET_DATA: Boat[] = [
     description:
       "Gozzo interamente concepito e realizzato nell'area flegrea dalla maestria dei maestri d'ascia locali e dal progettista Antonio Pugliese. Porta nel mondo l'eccellenza marinaresca montese con la caratteristica livrea a fasce bianche e nere, omaggio al gemellaggio con le navi scuola Amerigo Vespucci e Palinuro.",
     curiosity:
-      "Vincitrice assoluta a Les Voiles Latines di Saint-Tropez nel 2024 e prima classificata alla Procida Cup 2025.",
+      "Vincitrice assoluta a Les Voiles Latines di Saint-Tropez nel 2024 e prima classificata alla Procida Cup 2025. Il 18 settembre 2021, per il 167° anniversario del Porto di Ischia, è stata la prima barca a vela dopo innumerevoli anni a compiere interamente a vela atterraggio, ingresso e ormeggio nel bacino borbonico.",
     roleToday:
       "Ammiraglia sportiva dell'Associazione, designata per la cerimonia inaugurale dell'America's Cup a Napoli e per le regate internazionali.",
     image: "/images/janara-crew.jpeg",
     badge: "Campione Saint-Tropez 2024",
+    articleSlug: "18-settembre-2021-janara-167-anniversario-apertura-porto-di-ischia",
+    articleLabel: "18 Set 2021 · Janara entra a vela nel Porto di Ischia",
+    gallery: [
+      {
+        src: "/images/janara-crew.jpeg",
+        label: "Janara in Regata",
+        caption: "L'ammiraglia Janara in navigazione a vela latina nel Canale di Procida.",
+      },
+      {
+        src: "/images/ischia-porto-2021/janara-ingresso-canale-porto-ischia.jpg",
+        label: "Ingresso Porto d'Ischia",
+        caption: "18 settembre 2021: la prora di Janara entra interamente a vela tra i fanali del Porto di Ischia per il 167° anniversario.",
+        portrait: true,
+      },
+      {
+        src: "/images/ischia-porto-2021/janara-ormeggio-porto-ischia.jpg",
+        label: "All'Ormeggio a Ischia",
+        caption: "Janara ormeggiata alla banchina del Porto di Ischia con l'antenna issata e il tricolore al picco.",
+        portrait: true,
+      },
+      {
+        src: "/images/ischia-porto-2021/janara-riva-destra-autorita-ischia.jpg",
+        label: "Riva Destra & Autorità",
+        caption: "Lungo la Riva Destra del Porto di Ischia, ammirata dalle autorità marittime e dai cittadini ischitani.",
+        portrait: true,
+      },
+      {
+        src: "/images/ischia-porto-2021/janara-equipaggio-costumi-porto-ischia.jpg",
+        label: "Festa del Porto 2021",
+        caption: "A bordo di Janara al tramonto nel Porto di Ischia con i figuranti in abiti tradizionali durante le celebrazioni del 167° anniversario.",
+        portrait: true,
+      },
+    ],
   },
   {
     id: "quandel",
@@ -290,6 +324,14 @@ export const TIMELINE_DATA: TimelineItem[] = [
     title: "Riconoscimento Patrimonio Immateriale",
     description: "La Regione Campania (D.D. n. 239) riconosce i saperi della marineria flegrea del gozzo a vela latina e a remi come Patrimonio Culturale Immateriale.",
     highlight: true,
+  },
+  {
+    year: "18 Set 2021",
+    title: "167° Anniversario del Porto di Ischia: Janara entra a vela",
+    description:
+      "Partita da Monte di Procida il 17 settembre a vele spiegate, Janara inaugura i festeggiamenti del 167° anniversario dell'apertura del Porto di Ischia: prima barca a vela dopo innumerevoli anni a compiere interamente a vela atterraggio, ingresso e ormeggio, avviando il legame con la comunità ischitana e la Lega Navale locale.",
+    highlight: true,
+    href: "/blog/18-settembre-2021-janara-167-anniversario-apertura-porto-di-ischia",
   },
   {
     year: "2021",

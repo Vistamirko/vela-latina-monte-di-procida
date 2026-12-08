@@ -114,6 +114,22 @@ const DEFAULT_EVENTS: EventItem[] = [
     updatedAt: "2026-12-03T10:30:00.000Z",
   },
   {
+    id: "evt-ischia-porto-167-anniversario-2021",
+    title: "167° Anniversario dell'Apertura del Porto di Ischia · Janara a Vela",
+    date: "17–18 Settembre 2021",
+    location: "Porto di Ischia (NA)",
+    category: "manifestazione",
+    badge: "Ingresso Storico a Vela",
+    description:
+      "Partita da Monte di Procida il 17 settembre a vele spiegate, Janara inaugura il 167° anniversario del Porto di Ischia: prima barca a vela dopo innumerevoli anni a compiere interamente a vela atterraggio, ingresso e ormeggio, dando avvio all'amicizia con la comunità ischitana e la Lega Navale locale.",
+    imageUrl: "/images/ischia-porto-2021/janara-ingresso-canale-porto-ischia.jpg",
+    result: "Ingresso a Vela & Gemellaggio",
+    articleSlug: "18-settembre-2021-janara-167-anniversario-apertura-porto-di-ischia",
+    published: true,
+    createdAt: "2026-12-08T18:00:00.000Z",
+    updatedAt: "2026-12-08T18:00:00.000Z",
+  },
+  {
     id: "evt-varo-san-michele-2018",
     title: "Varo del Gozzo San Michele Arcangelo al Nabilah",
     date: "11 Novembre 2018",
@@ -303,6 +319,49 @@ Alle **ore 13:00**, conclusi i lavori dell'Assemblea, il *convivium* proseguirà
     publishedAt: "2026-12-03T10:30:00Z",
     createdAt: "2026-12-03T10:30:00.000Z",
     updatedAt: "2026-12-03T10:30:00.000Z",
+  },
+  {
+    id: "post-ischia-porto-167-anniversario-2021",
+    slug: "18-settembre-2021-janara-167-anniversario-apertura-porto-di-ischia",
+    title: "18 Settembre 2021: Janara inaugura a vela il 167° anniversario del Porto di Ischia",
+    excerpt:
+      "Partita a vele spiegate da Monte di Procida il 17 settembre 2021, Janara è stata dopo innumerevoli anni la prima barca a vela a compiere interamente a vela atterraggio, ingresso e ormeggio nel Porto di Ischia per il 167° anniversario dell'approdo borbonico.",
+    content: `Il **18 settembre 2021** segna una pagina memorabile nel diario di bordo di **Vela Latina Monte di Procida**: la nostra ammiraglia **Janara** è stata invitata a inaugurare i festeggiamenti per il **167° anniversario dell'apertura al traffico marittimo del Porto di Ischia**, aperto ufficialmente nel 1854 per volere di Ferdinando II di Borbone.
+
+## Da Monte di Procida a Ischia a vele spiegate
+
+La navigazione verso l'isola verde è iniziata il giorno precedente, il **17 settembre 2021**: partita dal porticciolo di **Monte di Procida**, Janara ha solcato il Canale di Procida e raggiunto le acque di Ischia con le **vele spiegate**, preparandosi ad aprire ufficialmente le celebrazioni della giornata successiva.
+
+![La prora di Janara in avvicinamento tra i fanali rosso e verde all'ingresso del Porto di Ischia](/images/ischia-porto-2021/janara-ingresso-canale-porto-ischia.jpg)
+
+## Un ingresso storico interamente a vela
+
+Il momento più suggestivo ed emozionante dell'intera partecipazione si è compiuto all'imboccatura dello storico bacino borbonico: **dopo innumerevoli anni**, e con le dovute autorizzazioni delle autorità marittime, **Janara è stata la prima barca a vela a eseguire interamente a vela tutte le manovre di atterraggio, ingresso e ormeggio all'interno del Porto di Ischia**.
+
+![Janara ormeggiata alla banchina del Porto di Ischia con l'antenna issata e il tricolore al picco](/images/ischia-porto-2021/janara-ormeggio-porto-ischia.jpg)
+
+Una manovra di grande precisione e sensibilità marinaresca, compiuta silenziosamente grazie al solo vento e all'armo tradizionale a vela latina, che ha incantato le **autorità presenti** e i tanti **cittadini ischitani** affacciati lungo la banchina.
+
+![Janara lungo la Riva Destra del Porto di Ischia, ammirata dalle autorità marittime e dai cittadini locali](/images/ischia-porto-2021/janara-riva-destra-autorita-ischia.jpg)
+
+## L'inizio di un'amicizia duratura con Ischia e la Lega Navale
+
+Quella del settembre 2021 non è rimasta un'impresa isolata: a quell'inaugurazione si sono poi succedute **numerose altre partecipazioni** agli appuntamenti del calendario marittimo ischitano, consolidando un legame sincero e duraturo tra Monte di Procida e Ischia.
+
+> La traversata e l'ingresso a vela nel Porto di Ischia del 18 settembre 2021 hanno permesso all'Associazione Vela Latina Monte di Procida di instaurare rapporti cordiali con la comunità ischitana e di stringere un'autentica amicizia e collaborazione con la **Lega Navale** locale.
+
+---
+
+- **Data dell'impresa**: 17–18 settembre 2021 (167° anniversario dell'apertura del Porto di Ischia)
+- **Imbarcazione protagonista**: Gozzo tradizionale a vela latina **Janara** — [Scopri la scheda della flotta](/associazione)
+- **Archivio e testimonianza**: Documentazione e fotografie a cura del Direttore **Claudio Fasano** (Archivio Storico Vela Latina Monte di Procida)`,
+    coverImage: "/images/ischia-porto-2021/janara-equipaggio-costumi-porto-ischia.jpg",
+    author: "Archivio Storico Vela Latina",
+    category: "Storia & Imprese",
+    published: true,
+    publishedAt: "2026-12-02T18:00:00Z",
+    createdAt: "2026-12-08T18:00:00.000Z",
+    updatedAt: "2026-12-08T18:00:00.000Z",
   },
   {
     id: "post-tesori-sommersi-canale-procida-2019",
@@ -1177,6 +1236,7 @@ export async function initDb(): Promise<void> {
         const editorialEventIds = [
           "evt-varo-san-michele-2018",
           "evt-assemblea-soci-chiar-di-luna-2026",
+          "evt-ischia-porto-167-anniversario-2021",
         ];
         for (const eventId of editorialEventIds) {
           const evt = DEFAULT_EVENTS.find((e) => e.id === eventId);
@@ -1206,6 +1266,7 @@ export async function initDb(): Promise<void> {
           "post-greci-san-montano-2019",
           "post-tesori-sommersi-canale-procida-2019",
           "post-assemblea-soci-chiar-di-luna-2026",
+          "post-ischia-porto-167-anniversario-2021",
         ];
         for (const postId of editorialPostIds) {
           const post = DEFAULT_BLOG_POSTS.find((p) => p.id === postId);

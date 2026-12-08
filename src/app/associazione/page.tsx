@@ -307,7 +307,7 @@ export default function AssociazionePage() {
                   href={`/blog/${activeBoat.articleSlug}`}
                   className="inline-flex items-center justify-between gap-2 px-4 py-3 bg-[#fbfaf6] border border-slate-300 hover:border-[#0a1c2a] text-[11px] font-mono uppercase tracking-wider text-[#0a1c2a] font-bold transition-colors"
                 >
-                  <span>Leggi la storia del Varo &amp; sfoglia le foto</span>
+                  <span>{activeBoat.articleLabel || "Leggi la storia del Varo & sfoglia le foto"}</span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#1b5b80] shrink-0" />
                 </Link>
               )}
